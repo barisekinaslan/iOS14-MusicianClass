@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		709AF7E02C209F1E00AA64AB /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709AF7DF2C209F1E00AA64AB /* main.swift */; };
+		709AF7E72C20EDF900AA64AB /* Musicians.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709AF7E62C20EDF900AA64AB /* Musicians.swift */; };
+		709AF7E92C20F2CE00AA64AB /* SuperMusician.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709AF7E82C20F2CE00AA64AB /* SuperMusician.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +27,8 @@
 /* Begin PBXFileReference section */
 		709AF7DC2C209F1E00AA64AB /* MusicianClass */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = MusicianClass; sourceTree = BUILT_PRODUCTS_DIR; };
 		709AF7DF2C209F1E00AA64AB /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		709AF7E62C20EDF900AA64AB /* Musicians.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Musicians.swift; sourceTree = "<group>"; };
+		709AF7E82C20F2CE00AA64AB /* SuperMusician.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperMusician.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,6 +62,8 @@
 			isa = PBXGroup;
 			children = (
 				709AF7DF2C209F1E00AA64AB /* main.swift */,
+				709AF7E62C20EDF900AA64AB /* Musicians.swift */,
+				709AF7E82C20F2CE00AA64AB /* SuperMusician.swift */,
 			);
 			path = MusicianClass;
 			sourceTree = "<group>";
@@ -120,6 +126,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				709AF7E72C20EDF900AA64AB /* Musicians.swift in Sources */,
+				709AF7E92C20F2CE00AA64AB /* SuperMusician.swift in Sources */,
 				709AF7E02C209F1E00AA64AB /* main.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
